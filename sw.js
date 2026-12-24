@@ -1,5 +1,5 @@
-const CACHE = "griddy-helper-v3";
-const SHELL = ["./","./index.html","./assets/index-Z1b4Afl5.css","./assets/index-dgQ-Xpx_.js","./assets/sim.worker-R3aMJFNE.js","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
+const CACHE = "griddy-helper-v4";
+const SHELL = ["./","./index.html","./assets/index-BjLz94vl.css","./assets/index-CmUEodSf.js","./assets/sim.worker-R3aMJFNE.js","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));
@@ -15,7 +15,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-  if (url.pathname.endsWith("/players.json") || url.pathname.endsWith("/draft-sync")) return;
+  if (url.pathname.endsWith("/players.json") || url.pathname.endsWith("/draft-sync") || url.pathname.endsWith("/pool-sync")) return;
   if (event.request.method !== "GET") return;
 
   event.respondWith(
