@@ -1,5 +1,5 @@
-const CACHE = "griddy-helper-v17";
-const SHELL = ["./","./index.html","./assets/index-BGH9s4xJ.js","./assets/index-BPDsbsmW.css","./assets/sim.worker-R3aMJFNE.js","./icon-192.png","./icon-512.png","./manifest.webmanifest","./tesseract/eng.traineddata.gz","./tesseract/tesseract-core-lstm.wasm","./tesseract/tesseract-core-lstm.wasm.js","./tesseract/tesseract-core-relaxedsimd-lstm.wasm","./tesseract/tesseract-core-relaxedsimd-lstm.wasm.js","./tesseract/tesseract-core-simd-lstm.wasm","./tesseract/tesseract-core-simd-lstm.wasm.js","./tesseract/worker.min.js"];
+const CACHE = "griddy-helper-v18";
+const SHELL = ["./","./index.html","./assets/index-D1tuy6m2.js","./assets/index-uOn0ONhd.css","./assets/sim.worker-R3aMJFNE.js","./icon-192.png","./icon-512.png","./manifest.webmanifest","./tesseract/eng.traineddata.gz","./tesseract/tesseract-core-lstm.wasm","./tesseract/tesseract-core-lstm.wasm.js","./tesseract/tesseract-core-relaxedsimd-lstm.wasm","./tesseract/tesseract-core-relaxedsimd-lstm.wasm.js","./tesseract/tesseract-core-simd-lstm.wasm","./tesseract/tesseract-core-simd-lstm.wasm.js","./tesseract/worker.min.js"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));
