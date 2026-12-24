@@ -1,5 +1,5 @@
-const CACHE = "griddy-helper-v10";
-const SHELL = ["./","./index.html","./assets/index-BjLz94vl.css","./assets/index-C8kuVWnp.js","./assets/sim.worker-R3aMJFNE.js","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
+const CACHE = "griddy-helper-v12";
+const SHELL = ["./","./index.html","./assets/index-BjLz94vl.css","./assets/index-Chyt5mLr.js","./assets/sim.worker-R3aMJFNE.js","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));
